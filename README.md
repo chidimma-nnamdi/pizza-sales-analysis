@@ -56,4 +56,4 @@ The Brie Carre Pizza sold the least, with 490, about half of the next lowest piz
 - pizza_dashboard.twb: the Tableau workbook
 
 ## About me
-I'm Chidimma, a junior data analyst based in Lagos, Nigeria. You can find me on LinkedIn: linkedin.com/in/nnamdi-chidimma
+I'm Chidimma, a junior data analyst based in Lagos, Nigeria. You can find me on LinkedIn: https://linkedin.com/in/nnamdi-chidimma
